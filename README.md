@@ -1,11 +1,15 @@
 <h2 align="left">Hey 👋! My name is Amanda, welcome to my profile!</h2>
 
-###
+##
 
 <p align="left">📚I'm a Computer Science student at the Federal University of Uberlândia.<br>🌟 In my spare time I like to model 3D figures and work on personal programs.<br>🎮 Geek culture and gaming.<br>🏞️ Nature lover & outdoor explorer</p>
+<p align="right">
+      <!-- Ilustração em pixel art à direita -->
+      <img src="https://user-images.githubusercontent.com/74038190/213911110-aedbef38-a29f-4b6b-a65c-11608b4f75a5.gif" alt="Fogueira" width="220" /> 
+</p>
 
 
-## 🤝 Connect
+### 🤝 Connect
 
 <p align="center">
   
@@ -35,11 +39,7 @@
 </div>
   
 
-###
 
-<img align="right" height="200" src="https://user-images.githubusercontent.com/74038190/213911110-aedbef38-a29f-4b6b-a65c-11608b4f75a5.gif"  />
-
-###
 
 <br clear="both">
 
